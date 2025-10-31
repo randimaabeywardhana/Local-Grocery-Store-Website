@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Register - FreshMart Groceries</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">
+                <h2>FreshMart</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li><a href="products.html"><i class="fas fa-shopping-basket"></i> Products</a></li>
+                <li class="active"><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>&copy; 2025 FreshMart</p>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="content">
+            <header>
+                <h1>Customer Registration</h1>
+                <p>Register to join our loyalty program and receive exclusive offers</p>
+            </header>
+
+            <div class="form-container">
+                <p>Fill out the form below to register as a FreshMart customer. You'll receive a loyalty card that gives you access to special discounts, weekly newsletters, and exclusive promotions.</p>
+                
+                <form id="registrationForm" onsubmit="event.preventDefault(); if(validateForm()) showSuccessMessage('registrationForm', 'Thank you for registering! Your loyalty card will be ready for pickup at our store within 48 hours.');">
+                    <div class="form-row">
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" placeholder="Enter your full name" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" placeholder="Enter your email address" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="birthdate">Date of Birth</label>
+                                <input type="date" id="birthdate">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <input type="text" id="address" placeholder="Enter your street address" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" placeholder="Enter your city" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="state">State *</label>
+                                <input type="text" id="state" placeholder="Enter your state" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="zip">ZIP Code *</label>
+                                <input type="text" id="zip" placeholder="Enter your ZIP code" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group" style="margin-top: 20px;">
+                        <label>Communication Preferences</label>
+                        <div style="display: flex; flex-wrap: wrap; margin-top: 10px;">
+                            <div style="margin-right: 20px; margin-bottom: 10px;">
+                                <input type="checkbox" id="newsletter" checked>
+                                <label for="newsletter">Weekly Newsletter</label>
+                            </div>
+                            <div style="margin-right: 20px; margin-bottom: 10px;">
+                                <input type="checkbox" id="promotions" checked>
+                                <label for="promotions">Promotions & Discounts</label>
+                            </div>
+                            <div style="margin-bottom: 10px;">
+                                <input type="checkbox" id="events">
+                                <label for="events">Store Events</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <button type="submit" class="submit-btn">Register</button>
+                    </div>
+                    
+                    <p style="margin-top: 20px; font-size: 0.9rem;">* Required fields</p>
+                </form>
+            </div>
+
+            <section class="cta-section" style="margin-top: 40px;">
+                <h2>Loyalty Program Benefits</h2>
+                <p>As a registered customer, you'll enjoy these exclusive benefits:</p>
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; margin-top: 20px;">
+                    <div style="text-align: center; margin: 10px 20px;">
+                        <i class="fas fa-tag fa-2x" style="color: white; margin-bottom: 10px;"></i>
+                        <p>Exclusive Discounts</p>
+                    </div>
+                    <div style="text-align: center; margin: 10px 20px;">
+                        <i class="fas fa-gift fa-2x" style="color: white; margin-bottom: 10px;"></i>
+                        <p>Birthday Rewards</p>
+                    </div>
+                    <div style="text-align: center; margin: 10px 20px;">
+                        <i class="fas fa-percent fa-2x" style="color: white; margin-bottom: 10px;"></i>
+                        <p>Member-Only Offers</p>
+                    </div>
+                    <div style="text-align: center; margin: 10px 20px;">
+                        <i class="fas fa-newspaper fa-2x" style="color: white; margin-bottom: 10px;"></i>
+                        <p>Weekly Newsletter</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>

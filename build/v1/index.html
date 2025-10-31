@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>FreshMart Groceries</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-CobsEEHb.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">
+                <h2>FreshMart</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="active"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li><a href="products.html"><i class="fas fa-shopping-basket"></i> Products</a></li>
+                <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>&copy; 2025 FreshMart</p>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="content">
+            <header>
+                <h1>Welcome to FreshMart Groceries</h1>
+                <p>Your neighborhood grocery store with fresh products and friendly service</p>
+            </header>
+
+            <!-- Image Slider -->
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1000" alt="Store Front">
+                        <div class="slide-caption">Our Welcoming Store Front</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?q=80&w=1000" alt="Fresh Produce">
+                        <div class="slide-caption">Fresh Produce Daily</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1595665593673-bf1ad72905c0?q=80&w=1000" alt="Bakery Section">
+                        <div class="slide-caption">Freshly Baked Goods</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1534723328310-e82dad3ee43f?q=80&w=1000" alt="Friendly Staff">
+                        <div class="slide-caption">Our Friendly Staff</div>
+                    </div>
+                </div>
+                <button class="slider-btn prev" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <section class="home-sections">
+                <div class="section-card">
+                    <i class="fas fa-leaf fa-3x"></i>
+                    <h2>Fresh Products</h2>
+                    <p>We source our products locally to ensure freshness and quality.</p>
+                </div>
+                <div class="section-card">
+                    <i class="fas fa-truck fa-3x"></i>
+                    <h2>Home Delivery</h2>
+                    <p>Order online and get your groceries delivered to your doorstep.</p>
+                </div>
+                <div class="section-card">
+                    <i class="fas fa-tags fa-3x"></i>
+                    <h2>Weekly Deals</h2>
+                    <p>Check out our special weekly deals and save on your grocery shopping.</p>
+                </div>
+            </section>
+
+            <section class="cta-section">
+                <h2>Join Our Loyalty Program</h2>
+                <p>Register today and start earning points on every purchase!</p>
+                <a href="register.html" class="btn">Register Now</a>
+            </section>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>

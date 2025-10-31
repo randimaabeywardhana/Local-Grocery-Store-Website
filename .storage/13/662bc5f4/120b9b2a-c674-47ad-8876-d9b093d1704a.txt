@@ -1,0 +1,15 @@
+$ cd /workspace/html_template
+$ ls
+
+index.html
+node_modules
+package.json
+pnpm-lock.yaml
+script.js
+style.css
+template_config.json
+$ pnpm run lint
+
+ ERR_PNPM_NO_SCRIPT  Missing script: lint
+
+Command "lint" not found.
